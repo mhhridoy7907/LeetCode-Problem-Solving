@@ -78,8 +78,22 @@ The repository is organized to keep the solutions easy to find and understand.
 ```text
 LeetCode-Problem-Solving/
 │
-├── Problems/  // All problems will be kept in this folder, including the question and its solution. //
-├── LICENNSE         
+├── Problems/
+│   │
+│   ├── 12. Integer to Roman/
+│   │   ├── problem.md
+│   │   └── solve.c
+│   │
+│   ├── 1464
+│   │   ├── problem.md
+│   │   └── solve.c
+│   │
+│   └── .../                //=====more======//
+│       ├── problem.md
+│       └── solve.c
+│
+├── LICENSE
+│
 └── README.md
 ```
 
